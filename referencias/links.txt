@@ -1,8 +1,0 @@
-REFERENCIAS FINAIS (3). Uso: so para entender funcionamento, organizacao e nivel de movimento. NAO copiar conteudo, cores, textos, ilustracoes nem marca.
-Criterio do Pietro: a forma como cada elemento e trabalhado (transicao entre secoes, construcao de cenario, tratamento de imagem).
-
-ref1 (site): https://deepbook-v2-wip.webflow.io/  (escuro, numeros grandes, ritmo de secoes curtas)
-ref2 (pagina inteira + gravacao): ref2-zettajoule.png e ref2-zettajoule.mp4 (ZettaJoule: objeto de produto central com titulo passando por tras, secoes claro/escuro alternadas, imagem full-width)
-ref3 (gravacao): ref3-mend.mp4 (Mend: hero com cenario 3D e cards de dados sobrepostos, secao escura com metricas ligadas por linhas, bento de widgets)
-
-Fora das 3 (guardada, nao usar como base): extra-spark.mp4 (Spark). Motivo: tom leve/brincalhao, menos adequado a empresa industrial.
