@@ -1,0 +1,1315 @@
+{
+  "version": 1,
+  "historyId": "3fb3c65f-8ff6-4099-823b-9261d384e25b",
+  "currentRevision": "0556e5b8-295f-45a7-bb34-2a468d919d66",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "assets/scene.js": {
+      "hash": "410797372288e6dda1da5cdfe8f5a1d483be8d23c63f4abe4a3237e08e07a4b7",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\41\\410797372288e6dda1da5cdfe8f5a1d483be8d23c63f4abe4a3237e08e07a4b7"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "31a2815f5897c16aeac800f44ffbfb9b25eade245cc7229e8fe4e520893136b6",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\31\\31a2815f5897c16aeac800f44ffbfb9b25eade245cc7229e8fe4e520893136b6"
+    },
+    "lib/three/LICENSE": {
+      "hash": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\8b\\8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "lib/three/jsm/environments/ColorEnvironment.js": {
+      "hash": "f17a9824d3deadd199bbfc17672636ddc79bb9cc0940a8942ca77c8239576e0a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\f1\\f17a9824d3deadd199bbfc17672636ddc79bb9cc0940a8942ca77c8239576e0a"
+    },
+    "lib/three/jsm/environments/DebugEnvironment.js": {
+      "hash": "e311ce2332fc924087beaedac01ba8e1f5b1ff7971f138fcdd5db96df0a15abd",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\e3\\e311ce2332fc924087beaedac01ba8e1f5b1ff7971f138fcdd5db96df0a15abd"
+    },
+    "lib/three/jsm/environments/RoomEnvironment.js": {
+      "hash": "55f466192cc84298755a424c5e040345006b2ee1455589b3b54126c2ea4123f4",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\55\\55f466192cc84298755a424c5e040345006b2ee1455589b3b54126c2ea4123f4"
+    },
+    "lib/three/jsm/geometries/BoxLineGeometry.js": {
+      "hash": "5f4bd99627f84e1fe81cf1927ca867ac2968c9354d5e54b11849d0887170ad51",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\5f\\5f4bd99627f84e1fe81cf1927ca867ac2968c9354d5e54b11849d0887170ad51"
+    },
+    "lib/three/jsm/geometries/ConvexGeometry.js": {
+      "hash": "f52f4c5f0cc42eaef25d7330e912693ae1d7a9b0df0a599cd35f5854e9ecb34e",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\f5\\f52f4c5f0cc42eaef25d7330e912693ae1d7a9b0df0a599cd35f5854e9ecb34e"
+    },
+    "lib/three/jsm/geometries/DecalGeometry.js": {
+      "hash": "6b2da6ea840926dfb0278841f96067c02964c73644c7f189720e89fe9baa2b10",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\6b\\6b2da6ea840926dfb0278841f96067c02964c73644c7f189720e89fe9baa2b10"
+    },
+    "lib/three/jsm/geometries/LoftGeometry.js": {
+      "hash": "e49b03dc9b057fe4ba1a12e3a5dabd99d28ede21ce7ea87394efedeb8b4a5e53",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\e4\\e49b03dc9b057fe4ba1a12e3a5dabd99d28ede21ce7ea87394efedeb8b4a5e53"
+    },
+    "lib/three/jsm/geometries/ParametricFunctions.js": {
+      "hash": "7d533863edda651735af91c613927b7681bbe5179fce1141fcfe6592ea3f88d9",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\7d\\7d533863edda651735af91c613927b7681bbe5179fce1141fcfe6592ea3f88d9"
+    },
+    "lib/three/jsm/geometries/ParametricGeometry.js": {
+      "hash": "f25b69d9f8a5a7f8e206bb151875609349dabaf9bd81830779033ed2521e8a7a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\f2\\f25b69d9f8a5a7f8e206bb151875609349dabaf9bd81830779033ed2521e8a7a"
+    },
+    "lib/three/jsm/geometries/RoundedBoxGeometry.js": {
+      "hash": "c5feab96123858ed8823c889b238dc8734adab7e760e3cfd21e7f3f2f3e348e3",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\c5\\c5feab96123858ed8823c889b238dc8734adab7e760e3cfd21e7f3f2f3e348e3"
+    },
+    "lib/three/jsm/geometries/TeapotGeometry.js": {
+      "hash": "05dfda4e24db0b48a3cc9c10b54c37ca4017921bd123175b0e57d72403227cd1",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\05\\05dfda4e24db0b48a3cc9c10b54c37ca4017921bd123175b0e57d72403227cd1"
+    },
+    "lib/three/jsm/geometries/TextGeometry.js": {
+      "hash": "edf69c1cd6087c84d020156d1adbb29b40b098e4cbe8da4c0c36bbadc58dceac",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\ed\\edf69c1cd6087c84d020156d1adbb29b40b098e4cbe8da4c0c36bbadc58dceac"
+    },
+    "lib/three/jsm/lights/LightProbeGenerator.js": {
+      "hash": "e609630d1f399c79dcf4a3f8063c81cb2344a0765df1ddf6335ccca3b40ffa98",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\e6\\e609630d1f399c79dcf4a3f8063c81cb2344a0765df1ddf6335ccca3b40ffa98"
+    },
+    "lib/three/jsm/lights/RectAreaLightTexturesLib.js": {
+      "hash": "6dd4043bb052594357a5eeff13dc0519f0a80b100b97ec80c12808f887897bc1",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\6d\\6dd4043bb052594357a5eeff13dc0519f0a80b100b97ec80c12808f887897bc1"
+    },
+    "lib/three/jsm/lights/RectAreaLightUniformsLib.js": {
+      "hash": "494fef2d731ff1689050cc6040ad78d927c22b9125a12f532beb0374c2811c6e",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\49\\494fef2d731ff1689050cc6040ad78d927c22b9125a12f532beb0374c2811c6e"
+    },
+    "lib/three/jsm/lights/SunLight.js": {
+      "hash": "580a50687031518ea66e4b0cb85884d657d2f7dc72d38e64e6c874d51f5aa2eb",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\58\\580a50687031518ea66e4b0cb85884d657d2f7dc72d38e64e6c874d51f5aa2eb"
+    },
+    "lib/three/jsm/lights/SunLightNode.js": {
+      "hash": "d64be448da7631e35c8382b4b80906326613739f4891301820886bddaaf9c337",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\d6\\d64be448da7631e35c8382b4b80906326613739f4891301820886bddaaf9c337"
+    },
+    "lib/three/jsm/lights/SunLightShadow.js": {
+      "hash": "fd3ecd1e7d426813607f2829a1f767c0473ddbf3b3507d1cc9cca888a6839e31",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\fd\\fd3ecd1e7d426813607f2829a1f767c0473ddbf3b3507d1cc9cca888a6839e31"
+    },
+    "lib/three/jsm/lights/SunShadowNode.js": {
+      "hash": "3e5e7f347c49f59b946b6958f2b88863fc7ee38fd6b992917f4a6c2f2190654c",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\3e\\3e5e7f347c49f59b946b6958f2b88863fc7ee38fd6b992917f4a6c2f2190654c"
+    },
+    "lib/three/jsm/math/Capsule.js": {
+      "hash": "be54c3c58483a7f6b0184dbc6ffdcea58ac13515a7d9fd19ed675b9edfc5f319",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\be\\be54c3c58483a7f6b0184dbc6ffdcea58ac13515a7d9fd19ed675b9edfc5f319"
+    },
+    "lib/three/jsm/math/ColorConverter.js": {
+      "hash": "b3f2ec9d1757e8fba0c5279e98f6cad40ca8d9c6f084d6bc6ad1e189b2aa960d",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\b3\\b3f2ec9d1757e8fba0c5279e98f6cad40ca8d9c6f084d6bc6ad1e189b2aa960d"
+    },
+    "lib/three/jsm/math/ColorSpaces.js": {
+      "hash": "cc35c01c793cd17ccded7bc8142abffd3ce0d60dd6de8d5d216983bd05aee262",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\cc\\cc35c01c793cd17ccded7bc8142abffd3ce0d60dd6de8d5d216983bd05aee262"
+    },
+    "lib/three/jsm/math/ConvexHull.js": {
+      "hash": "7b7d53ed4533556f555440676d2cbc3680ffab32b1a910c79c9a522019bd3a06",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\7b\\7b7d53ed4533556f555440676d2cbc3680ffab32b1a910c79c9a522019bd3a06"
+    },
+    "lib/three/jsm/math/ImprovedNoise.js": {
+      "hash": "d3821241e25bf0c8bfc13cec941924573bbaaf8f599a4fa07d60664b97832b39",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\d3\\d3821241e25bf0c8bfc13cec941924573bbaaf8f599a4fa07d60664b97832b39"
+    },
+    "lib/three/jsm/math/Lut.js": {
+      "hash": "9d28da08dc4fb3abfbe03b893d6d3d81e2e87519ba2f3b88fbc50a4c5f296cd2",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\9d\\9d28da08dc4fb3abfbe03b893d6d3d81e2e87519ba2f3b88fbc50a4c5f296cd2"
+    },
+    "lib/three/jsm/math/MeshSurfaceSampler.js": {
+      "hash": "a70ab7a8f28b96cd51f09b7c4d5987167bdc23b91b2a26134766a180751aee43",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\a7\\a70ab7a8f28b96cd51f09b7c4d5987167bdc23b91b2a26134766a180751aee43"
+    },
+    "lib/three/jsm/math/OBB.js": {
+      "hash": "6c0ec2e20fac26819dc3ece3b742ad115894c3a5ce3551ae9e371bd211e21696",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\6c\\6c0ec2e20fac26819dc3ece3b742ad115894c3a5ce3551ae9e371bd211e21696"
+    },
+    "lib/three/jsm/math/Octree.js": {
+      "hash": "751f8fff630d2fbc1fa868d7b7f6a1a6ab14dc338011a0a61f6297ae8f5f41ad",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\75\\751f8fff630d2fbc1fa868d7b7f6a1a6ab14dc338011a0a61f6297ae8f5f41ad"
+    },
+    "lib/three/jsm/math/SimplexNoise.js": {
+      "hash": "4b1455617135e6b477de76244de07547d95570643379b72f4758e50161b06072",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\4b\\4b1455617135e6b477de76244de07547d95570643379b72f4758e50161b06072"
+    },
+    "lib/three/jsm/objects/GaussianSplat.js": {
+      "hash": "57463d0d107c5cf98e77e86a9694507e89e6931d09b104d9f3885ac3723ac2ab",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\57\\57463d0d107c5cf98e77e86a9694507e89e6931d09b104d9f3885ac3723ac2ab"
+    },
+    "lib/three/jsm/objects/GroundedSkybox.js": {
+      "hash": "86e13051e05cb5beed632a377abc9eff13fd7cae10f1f5fb4d8cc41ce1cf2681",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\86\\86e13051e05cb5beed632a377abc9eff13fd7cae10f1f5fb4d8cc41ce1cf2681"
+    },
+    "lib/three/jsm/objects/Lensflare.js": {
+      "hash": "f313c7d783dd25b29194e51aeed046ff9f52716d226b66984dc90aa925d00447",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\f3\\f313c7d783dd25b29194e51aeed046ff9f52716d226b66984dc90aa925d00447"
+    },
+    "lib/three/jsm/objects/LensflareMesh.js": {
+      "hash": "3e5767b9a11e4ae9d4ec7d22cb9168f5abe4cb849f086bf2d833455c34620332",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\3e\\3e5767b9a11e4ae9d4ec7d22cb9168f5abe4cb849f086bf2d833455c34620332"
+    },
+    "lib/three/jsm/objects/MarchingCubes.js": {
+      "hash": "fe9c6ace2c079bf540befd164ce492de98c820d8b86a722b1060833d42ad9c80",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\fe\\fe9c6ace2c079bf540befd164ce492de98c820d8b86a722b1060833d42ad9c80"
+    },
+    "lib/three/jsm/objects/Reflector.js": {
+      "hash": "542861de2dea2e24729a1fa4962424214e1637368017bdd48d5f27eb64dda0fb",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\54\\542861de2dea2e24729a1fa4962424214e1637368017bdd48d5f27eb64dda0fb"
+    },
+    "lib/three/jsm/objects/ReflectorForSSRPass.js": {
+      "hash": "3198dd0f966779837a85b8905370612f44389029f8b700bc2b19c0a3b58d1896",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\31\\3198dd0f966779837a85b8905370612f44389029f8b700bc2b19c0a3b58d1896"
+    },
+    "lib/three/jsm/objects/Refractor.js": {
+      "hash": "512c4ec056b8af3c7aa24f80a74d606dfd10c06697686b2b73df8dbe7f2f9d78",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\51\\512c4ec056b8af3c7aa24f80a74d606dfd10c06697686b2b73df8dbe7f2f9d78"
+    },
+    "lib/three/jsm/objects/ShadowMesh.js": {
+      "hash": "e28c3440a3dfd9377ac52ce38501712b4441216384947954761d9e1481aa4bf5",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\e2\\e28c3440a3dfd9377ac52ce38501712b4441216384947954761d9e1481aa4bf5"
+    },
+    "lib/three/jsm/objects/Sky.js": {
+      "hash": "34121b60a3bd9adc004a5a637f6135e9d2b72757eeb9e476ae1988fe2db6a9fb",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\34\\34121b60a3bd9adc004a5a637f6135e9d2b72757eeb9e476ae1988fe2db6a9fb"
+    },
+    "lib/three/jsm/objects/SkyMesh.js": {
+      "hash": "64804362f468a70d5d0283161241d85ef5c47fa1944ca916542a04217c3ebe64",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\64\\64804362f468a70d5d0283161241d85ef5c47fa1944ca916542a04217c3ebe64"
+    },
+    "lib/three/jsm/objects/Water.js": {
+      "hash": "3386670ba86003a32f5efe449041bd108d4cf1e0661849caa814741a2aaf395b",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\33\\3386670ba86003a32f5efe449041bd108d4cf1e0661849caa814741a2aaf395b"
+    },
+    "lib/three/jsm/objects/Water2.js": {
+      "hash": "80180ce0b031169883e14a79374e2c4d899b7726a1af4897dd7a9efc9d9240f7",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\80\\80180ce0b031169883e14a79374e2c4d899b7726a1af4897dd7a9efc9d9240f7"
+    },
+    "lib/three/jsm/objects/Water2Mesh.js": {
+      "hash": "94cd418c476a24c52cfca3b59c0c5541c229b1818b4f1d37d12689ec0a6bc60e",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\94\\94cd418c476a24c52cfca3b59c0c5541c229b1818b4f1d37d12689ec0a6bc60e"
+    },
+    "lib/three/jsm/objects/WaterMesh.js": {
+      "hash": "e2f5d0a50ac00b1c1817ea68ea43697cfb168ce30bbb9e4cc4a2b44fca23c92b",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\e2\\e2f5d0a50ac00b1c1817ea68ea43697cfb168ce30bbb9e4cc4a2b44fca23c92b"
+    },
+    "lib/three/jsm/postprocessing/AfterimagePass.js": {
+      "hash": "8cc0c8724a674a649d438c932e0b5f287e7d02f9fc35f627b669180bf4d2cc01",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\8c\\8cc0c8724a674a649d438c932e0b5f287e7d02f9fc35f627b669180bf4d2cc01"
+    },
+    "lib/three/jsm/postprocessing/BloomPass.js": {
+      "hash": "5dcc005e8782003124a3e1406bbc37ce9b014791e263692fb098a81fc9c45e2a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\5d\\5dcc005e8782003124a3e1406bbc37ce9b014791e263692fb098a81fc9c45e2a"
+    },
+    "lib/three/jsm/postprocessing/BokehPass.js": {
+      "hash": "3e1b0b0077a190fcea7f728c3929d1b33fb182bbac15549635e113193d868f45",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\3e\\3e1b0b0077a190fcea7f728c3929d1b33fb182bbac15549635e113193d868f45"
+    },
+    "lib/three/jsm/postprocessing/ClearPass.js": {
+      "hash": "69c525e8e3be28999453177a9d0bd1771d27a4d04378307242802fec84301bcb",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\69\\69c525e8e3be28999453177a9d0bd1771d27a4d04378307242802fec84301bcb"
+    },
+    "lib/three/jsm/postprocessing/CubeTexturePass.js": {
+      "hash": "3cc339151ad8deb69cbe7fab5c9d70d3190afc1446554256f4149791f7ff438f",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\3c\\3cc339151ad8deb69cbe7fab5c9d70d3190afc1446554256f4149791f7ff438f"
+    },
+    "lib/three/jsm/postprocessing/DotScreenPass.js": {
+      "hash": "ef8fc81f6697a76abf42fe8a5e16343c7254b8ece68f2f2eb7a20190c86e3fe1",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\ef\\ef8fc81f6697a76abf42fe8a5e16343c7254b8ece68f2f2eb7a20190c86e3fe1"
+    },
+    "lib/three/jsm/postprocessing/EffectComposer.js": {
+      "hash": "4e079a5886152d7e529a59aef644e968ab4d32c6a33ce016b36bf29b2eac26f7",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\4e\\4e079a5886152d7e529a59aef644e968ab4d32c6a33ce016b36bf29b2eac26f7"
+    },
+    "lib/three/jsm/postprocessing/FXAAPass.js": {
+      "hash": "aa4e87a28f57e5508405730ee6bc09775b33acd3e87b3b24ef0d722b71e9d33a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\aa\\aa4e87a28f57e5508405730ee6bc09775b33acd3e87b3b24ef0d722b71e9d33a"
+    },
+    "lib/three/jsm/postprocessing/FilmPass.js": {
+      "hash": "709a6e640b5ced2449e458d57656173208e81af064e414b9c6f775cbf1287ed2",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\70\\709a6e640b5ced2449e458d57656173208e81af064e414b9c6f775cbf1287ed2"
+    },
+    "lib/three/jsm/postprocessing/GTAOPass.js": {
+      "hash": "78f278563029f53a97c662bf9bcc5bf89b12b3e9ab2b80270dbb53c2d0a81162",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\78\\78f278563029f53a97c662bf9bcc5bf89b12b3e9ab2b80270dbb53c2d0a81162"
+    },
+    "lib/three/jsm/postprocessing/GlitchPass.js": {
+      "hash": "8329d0656ce595dc70cf5d7c80c4ab0b7021bf906cea714f4aace77d56e67731",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\83\\8329d0656ce595dc70cf5d7c80c4ab0b7021bf906cea714f4aace77d56e67731"
+    },
+    "lib/three/jsm/postprocessing/HalftonePass.js": {
+      "hash": "af7b1a9b82992c194d3a59ba15d74b4146231f7fbdc37345d4191ec974726aa9",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\af\\af7b1a9b82992c194d3a59ba15d74b4146231f7fbdc37345d4191ec974726aa9"
+    },
+    "lib/three/jsm/postprocessing/LUTPass.js": {
+      "hash": "aef64d31e2528d25bccc00dd0c2d5aaf0a1d10f8ff9c7b66cfb48aeaba54987f",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\ae\\aef64d31e2528d25bccc00dd0c2d5aaf0a1d10f8ff9c7b66cfb48aeaba54987f"
+    },
+    "lib/three/jsm/postprocessing/MaskPass.js": {
+      "hash": "7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\7c\\7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3"
+    },
+    "lib/three/jsm/postprocessing/OutlinePass.js": {
+      "hash": "8eb486b1436432cf6f080c4a55b027f6d56b3ea66a9735c140a8be986107667b",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\8e\\8eb486b1436432cf6f080c4a55b027f6d56b3ea66a9735c140a8be986107667b"
+    },
+    "lib/three/jsm/postprocessing/OutputPass.js": {
+      "hash": "02e4a261af34de71338185e9e87f0cbe5cba9115608d984363e1269dec1d2272",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\02\\02e4a261af34de71338185e9e87f0cbe5cba9115608d984363e1269dec1d2272"
+    },
+    "lib/three/jsm/postprocessing/Pass.js": {
+      "hash": "444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\44\\444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5"
+    },
+    "lib/three/jsm/postprocessing/RenderPass.js": {
+      "hash": "817f6c3cdcd0fd41515d112359ea0532568eefb5aabd3b33903957ebca1b8a6a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\81\\817f6c3cdcd0fd41515d112359ea0532568eefb5aabd3b33903957ebca1b8a6a"
+    },
+    "lib/three/jsm/postprocessing/RenderPixelatedPass.js": {
+      "hash": "7da0c022251a23fecc717d9b9ae438ba53c31b2e579facae559e6f50ac979444",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\7d\\7da0c022251a23fecc717d9b9ae438ba53c31b2e579facae559e6f50ac979444"
+    },
+    "lib/three/jsm/postprocessing/RenderTransitionPass.js": {
+      "hash": "215c71157f95965a82bfb4d8c70fb023e2b3102ab83e5c26bc1d3dd30bd26d4a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\21\\215c71157f95965a82bfb4d8c70fb023e2b3102ab83e5c26bc1d3dd30bd26d4a"
+    },
+    "lib/three/jsm/postprocessing/SAOPass.js": {
+      "hash": "fc66f83abeb26d6b6cf82680d9fe2e49158f7ed0bdf26ab2449267ccc1edfa79",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\fc\\fc66f83abeb26d6b6cf82680d9fe2e49158f7ed0bdf26ab2449267ccc1edfa79"
+    },
+    "lib/three/jsm/postprocessing/SMAAPass.js": {
+      "hash": "1a96804b8cb33ba76a67f9a8e77f2d5e2bf47b1a5c9a8476901aa75e24acb85c",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\1a\\1a96804b8cb33ba76a67f9a8e77f2d5e2bf47b1a5c9a8476901aa75e24acb85c"
+    },
+    "lib/three/jsm/postprocessing/SSAARenderPass.js": {
+      "hash": "cd2b8e83b32e806091117dfbeff1f8f4e78df0175a4a3acd865b9989df1c420b",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\cd\\cd2b8e83b32e806091117dfbeff1f8f4e78df0175a4a3acd865b9989df1c420b"
+    },
+    "lib/three/jsm/postprocessing/SSAOPass.js": {
+      "hash": "2f9c02a53e09917d039c07c5bd7a110f1ce39bc5ab2affa316ea94f5198ec586",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\2f\\2f9c02a53e09917d039c07c5bd7a110f1ce39bc5ab2affa316ea94f5198ec586"
+    },
+    "lib/three/jsm/postprocessing/SSRPass.js": {
+      "hash": "7d02386b7e54fd245ebb1f4329918e65cfe8c292a74e33edeb506b8a0935ee1f",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\7d\\7d02386b7e54fd245ebb1f4329918e65cfe8c292a74e33edeb506b8a0935ee1f"
+    },
+    "lib/three/jsm/postprocessing/SavePass.js": {
+      "hash": "408f2375ce09797499edcc73be2d57b68db4080937775e333497db1489138781",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\40\\408f2375ce09797499edcc73be2d57b68db4080937775e333497db1489138781"
+    },
+    "lib/three/jsm/postprocessing/ShaderPass.js": {
+      "hash": "e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\e2\\e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d"
+    },
+    "lib/three/jsm/postprocessing/TAARenderPass.js": {
+      "hash": "463dbda5d1f0f401b3575f60eddd2a84234ff5be44d29a3dc41129c34aba0f47",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\46\\463dbda5d1f0f401b3575f60eddd2a84234ff5be44d29a3dc41129c34aba0f47"
+    },
+    "lib/three/jsm/postprocessing/TexturePass.js": {
+      "hash": "402cfcdda8e69db5f0faa778c51b97fc2ec740846a088d169f555fc3403b7d7d",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\40\\402cfcdda8e69db5f0faa778c51b97fc2ec740846a088d169f555fc3403b7d7d"
+    },
+    "lib/three/jsm/postprocessing/UnrealBloomPass.js": {
+      "hash": "ba8f2fcadfa6588384c9473498f974d81d120f02f0e63a0e59c265202a006b5a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\ba\\ba8f2fcadfa6588384c9473498f974d81d120f02f0e63a0e59c265202a006b5a"
+    },
+    "lib/three/jsm/shaders/ACESFilmicToneMappingShader.js": {
+      "hash": "47b2114c8b76e7e1b077ba1fbff949a092461072a07600cfea27c7c6b486f71e",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\47\\47b2114c8b76e7e1b077ba1fbff949a092461072a07600cfea27c7c6b486f71e"
+    },
+    "lib/three/jsm/shaders/AfterimageShader.js": {
+      "hash": "fb842ae657379a6ee3b431bd864b4e4956d36df14daf502bf6ffecdbf14de8bb",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\fb\\fb842ae657379a6ee3b431bd864b4e4956d36df14daf502bf6ffecdbf14de8bb"
+    },
+    "lib/three/jsm/shaders/BasicShader.js": {
+      "hash": "df365e491471e506d3665b58efbaf1e07618f18ade42cfae68843438ec72cc07",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\df\\df365e491471e506d3665b58efbaf1e07618f18ade42cfae68843438ec72cc07"
+    },
+    "lib/three/jsm/shaders/BleachBypassShader.js": {
+      "hash": "09309e11465b488fede34a85e1ee5e1610e3e9e5ec09cb7f91cdd0ee353c5a8c",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\09\\09309e11465b488fede34a85e1ee5e1610e3e9e5ec09cb7f91cdd0ee353c5a8c"
+    },
+    "lib/three/jsm/shaders/BlendShader.js": {
+      "hash": "6a437abf3ac314fef109209fc7c8809864d1ee18e52d2864a3f2309ec1b5d394",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\6a\\6a437abf3ac314fef109209fc7c8809864d1ee18e52d2864a3f2309ec1b5d394"
+    },
+    "lib/three/jsm/shaders/BokehShader.js": {
+      "hash": "bd8525158e3574a803f2e2ce5d5e263349a80ee41bf789e71446b9caa256aa9a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\bd\\bd8525158e3574a803f2e2ce5d5e263349a80ee41bf789e71446b9caa256aa9a"
+    },
+    "lib/three/jsm/shaders/BokehShader2.js": {
+      "hash": "2aa29eebe47bff7fb5fe059df1be3e94430e3498ae14da947166979452145b65",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\2a\\2aa29eebe47bff7fb5fe059df1be3e94430e3498ae14da947166979452145b65"
+    },
+    "lib/three/jsm/shaders/BrightnessContrastShader.js": {
+      "hash": "9c72d86e39c9436d291b92210003073e6c1d8a791f05c723221d799eb4867ac0",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\9c\\9c72d86e39c9436d291b92210003073e6c1d8a791f05c723221d799eb4867ac0"
+    },
+    "lib/three/jsm/shaders/ColorCorrectionShader.js": {
+      "hash": "f40ee720d3cbfd8526d1f85ce8c4a2832f926e36a34926c6b2fb04d96322c430",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\f4\\f40ee720d3cbfd8526d1f85ce8c4a2832f926e36a34926c6b2fb04d96322c430"
+    },
+    "lib/three/jsm/shaders/ColorifyShader.js": {
+      "hash": "73993a34f2b5036c618d9bb0c7413cb7a15c3fc9bf2ca5f649a17e4cae4ed45b",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\73\\73993a34f2b5036c618d9bb0c7413cb7a15c3fc9bf2ca5f649a17e4cae4ed45b"
+    },
+    "lib/three/jsm/shaders/ConvolutionShader.js": {
+      "hash": "bad71ed02351acb701e62e21a9d11f044c2c689d924d714061edb756fbea8ace",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\ba\\bad71ed02351acb701e62e21a9d11f044c2c689d924d714061edb756fbea8ace"
+    },
+    "lib/three/jsm/shaders/CopyShader.js": {
+      "hash": "a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\a3\\a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718"
+    },
+    "lib/three/jsm/shaders/DOFMipMapShader.js": {
+      "hash": "835cae7d3c44ac9b32143d5e213df29a12571d96406d114ba1bc957e82f36856",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\83\\835cae7d3c44ac9b32143d5e213df29a12571d96406d114ba1bc957e82f36856"
+    },
+    "lib/three/jsm/shaders/DepthLimitedBlurShader.js": {
+      "hash": "c1594724212f6842fb4ccbbf72d686e2770a6213fe5ff4dbb13335897f6c7ade",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\c1\\c1594724212f6842fb4ccbbf72d686e2770a6213fe5ff4dbb13335897f6c7ade"
+    },
+    "lib/three/jsm/shaders/DigitalGlitch.js": {
+      "hash": "873b9b39114ff174ca533be1e998a8c2db925e2fb9808e953c60167813432c63",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\87\\873b9b39114ff174ca533be1e998a8c2db925e2fb9808e953c60167813432c63"
+    },
+    "lib/three/jsm/shaders/DotScreenShader.js": {
+      "hash": "959a2e0ea3d4a89d67754e417c56bd67abd632427d51fab19361003cd0ca7cef",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\95\\959a2e0ea3d4a89d67754e417c56bd67abd632427d51fab19361003cd0ca7cef"
+    },
+    "lib/three/jsm/shaders/ExposureShader.js": {
+      "hash": "82a611e3b59922f75db1e0aaa86a7113f92915e5e896315b47d6c59288510928",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\82\\82a611e3b59922f75db1e0aaa86a7113f92915e5e896315b47d6c59288510928"
+    },
+    "lib/three/jsm/shaders/FXAAShader.js": {
+      "hash": "b8303d179f9d5d40a052483e8cfb49c29afb6e60396080e472a6950b51700dac",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\b8\\b8303d179f9d5d40a052483e8cfb49c29afb6e60396080e472a6950b51700dac"
+    },
+    "lib/three/jsm/shaders/FilmShader.js": {
+      "hash": "744c619c70f949af5d3f0f9edb27573743ab9ad12869e7c306ffb3d0caff7bb5",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\74\\744c619c70f949af5d3f0f9edb27573743ab9ad12869e7c306ffb3d0caff7bb5"
+    },
+    "lib/three/jsm/shaders/FocusShader.js": {
+      "hash": "2171570ccc0ecf3977028bba803bd9eef0ea9a2715cbd610ed6dd0535a550bc9",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\21\\2171570ccc0ecf3977028bba803bd9eef0ea9a2715cbd610ed6dd0535a550bc9"
+    },
+    "lib/three/jsm/shaders/FreiChenShader.js": {
+      "hash": "5b17d604dc9861f8a424ea07a89c225989e0c922bf2f7a083065fa19b3a8f355",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\5b\\5b17d604dc9861f8a424ea07a89c225989e0c922bf2f7a083065fa19b3a8f355"
+    },
+    "lib/three/jsm/shaders/GTAOShader.js": {
+      "hash": "f7663d7726e884cee748d9b86ddc7416a99f81a181342cfbaa0845d993ea09cc",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\f7\\f7663d7726e884cee748d9b86ddc7416a99f81a181342cfbaa0845d993ea09cc"
+    },
+    "lib/three/jsm/shaders/GammaCorrectionShader.js": {
+      "hash": "e73c9ab25b0262c97838355701154c272c792b71f03756a1f7d504c4fca3ab25",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\e7\\e73c9ab25b0262c97838355701154c272c792b71f03756a1f7d504c4fca3ab25"
+    },
+    "lib/three/jsm/shaders/HalftoneShader.js": {
+      "hash": "c3c75173fb0b539c7dfaf296770da520816b8bcf6263e185da0fb1fb35a11032",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\c3\\c3c75173fb0b539c7dfaf296770da520816b8bcf6263e185da0fb1fb35a11032"
+    },
+    "lib/three/jsm/shaders/HorizontalBlurShader.js": {
+      "hash": "a155715ca3bfe4fd1f9efc51f189fecd5c53160df47dd571a7d5936dc436ab0c",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\a1\\a155715ca3bfe4fd1f9efc51f189fecd5c53160df47dd571a7d5936dc436ab0c"
+    },
+    "lib/three/jsm/shaders/HorizontalTiltShiftShader.js": {
+      "hash": "772f0865e95c4ecd7e6b016191b5d544d23ea4f048ff0efdc33898ee52fb3fa2",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\77\\772f0865e95c4ecd7e6b016191b5d544d23ea4f048ff0efdc33898ee52fb3fa2"
+    },
+    "lib/three/jsm/shaders/HueSaturationShader.js": {
+      "hash": "5b2f1ee9cdb847c6f8b3196cf9912f12eb1361706e312aa54d0c61578c9886df",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\5b\\5b2f1ee9cdb847c6f8b3196cf9912f12eb1361706e312aa54d0c61578c9886df"
+    },
+    "lib/three/jsm/shaders/KaleidoShader.js": {
+      "hash": "dfc1431e2e6b328c724c614a997e3496e9db027c0685f8a228f5b9003e65a81a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\df\\dfc1431e2e6b328c724c614a997e3496e9db027c0685f8a228f5b9003e65a81a"
+    },
+    "lib/three/jsm/shaders/LuminosityHighPassShader.js": {
+      "hash": "5044f780b6e6cf863947f64c36fe1587132f7fbe395ada863cd1e5f0388dcf1e",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\50\\5044f780b6e6cf863947f64c36fe1587132f7fbe395ada863cd1e5f0388dcf1e"
+    },
+    "lib/three/jsm/shaders/LuminosityShader.js": {
+      "hash": "32f164b72b1590a9be95be1ecc768fc496de4337370401267d104b12934d9a84",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\32\\32f164b72b1590a9be95be1ecc768fc496de4337370401267d104b12934d9a84"
+    },
+    "lib/three/jsm/shaders/MirrorShader.js": {
+      "hash": "4d8002c804b34d135a54e773bf1808d813b67fc8b1eb688d87907293b1e1404a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\4d\\4d8002c804b34d135a54e773bf1808d813b67fc8b1eb688d87907293b1e1404a"
+    },
+    "lib/three/jsm/shaders/NormalMapShader.js": {
+      "hash": "66273de182be159471d74beefdc303494c3e3b1d247af390f0882214d4bb8f9a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\66\\66273de182be159471d74beefdc303494c3e3b1d247af390f0882214d4bb8f9a"
+    },
+    "lib/three/jsm/shaders/OutputShader.js": {
+      "hash": "353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\35\\353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2"
+    },
+    "lib/three/jsm/shaders/PoissonDenoiseShader.js": {
+      "hash": "b07ccfcdcd74f83cffd6d48834b18873545806421204a4d75143bd09756bc92d",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\b0\\b07ccfcdcd74f83cffd6d48834b18873545806421204a4d75143bd09756bc92d"
+    },
+    "lib/three/jsm/shaders/RGBShiftShader.js": {
+      "hash": "69e7872f4719533013da7ca2a0bbbf9f369bc85a6efb6db76361a75fd4816b8b",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\69\\69e7872f4719533013da7ca2a0bbbf9f369bc85a6efb6db76361a75fd4816b8b"
+    },
+    "lib/three/jsm/shaders/SAOShader.js": {
+      "hash": "ca43e4a87db2d856ff6ad0f5466e3c92b132b520fe50133c9b708911ae473a5f",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\ca\\ca43e4a87db2d856ff6ad0f5466e3c92b132b520fe50133c9b708911ae473a5f"
+    },
+    "lib/three/jsm/shaders/SMAAShader.js": {
+      "hash": "48ce320a6bf5c33806c4fa13ade7e3ab199f7856838d36b05ae82204db8a1c15",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\48\\48ce320a6bf5c33806c4fa13ade7e3ab199f7856838d36b05ae82204db8a1c15"
+    },
+    "lib/three/jsm/shaders/SSAOShader.js": {
+      "hash": "034dad98927ed8f2677a19ce56d4da1212ce5070ed2666157106025dc260bb55",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\03\\034dad98927ed8f2677a19ce56d4da1212ce5070ed2666157106025dc260bb55"
+    },
+    "lib/three/jsm/shaders/SSRShader.js": {
+      "hash": "59dcf87b90af519cdeb66088957b72c6b79c7b95ef574b4cdeda788bf3f80822",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\59\\59dcf87b90af519cdeb66088957b72c6b79c7b95ef574b4cdeda788bf3f80822"
+    },
+    "lib/three/jsm/shaders/SepiaShader.js": {
+      "hash": "b7994fb98e6f37bf163ae3454b61a837170449f9ebc2fee515c7b39481bcd16e",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\b7\\b7994fb98e6f37bf163ae3454b61a837170449f9ebc2fee515c7b39481bcd16e"
+    },
+    "lib/three/jsm/shaders/SobelOperatorShader.js": {
+      "hash": "553abd07b89b64eeacd67d99be66bd873d63b0dcedd4d5db76dfa8e66b697af9",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\55\\553abd07b89b64eeacd67d99be66bd873d63b0dcedd4d5db76dfa8e66b697af9"
+    },
+    "lib/three/jsm/shaders/SubsurfaceScatteringShader.js": {
+      "hash": "60d14b64cb46dfd51c0818949bd44f7d2c48e3fc12e3b5c6a769f1816a4cd9cd",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\60\\60d14b64cb46dfd51c0818949bd44f7d2c48e3fc12e3b5c6a769f1816a4cd9cd"
+    },
+    "lib/three/jsm/shaders/TechnicolorShader.js": {
+      "hash": "76069639082a38869d7eff6d7f86ac31304ace10e44161085ec8f4563c73b617",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\76\\76069639082a38869d7eff6d7f86ac31304ace10e44161085ec8f4563c73b617"
+    },
+    "lib/three/jsm/shaders/ToonShader.js": {
+      "hash": "650cf00e7309e8721218e1cb92c1f1a5870a6161151e1cb54865dfaaa5de5014",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\65\\650cf00e7309e8721218e1cb92c1f1a5870a6161151e1cb54865dfaaa5de5014"
+    },
+    "lib/three/jsm/shaders/TriangleBlurShader.js": {
+      "hash": "c0ce699bf1d5a10a5ad7cea1439a6f8f491a4ad274d9578caf247f5eb2fb0726",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\c0\\c0ce699bf1d5a10a5ad7cea1439a6f8f491a4ad274d9578caf247f5eb2fb0726"
+    },
+    "lib/three/jsm/shaders/UnpackDepthRGBAShader.js": {
+      "hash": "9307301a3d5e8c4b3ae2653b07b0b332567f5fee45774c4723160fd0ea132837",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\93\\9307301a3d5e8c4b3ae2653b07b0b332567f5fee45774c4723160fd0ea132837"
+    },
+    "lib/three/jsm/shaders/VelocityShader.js": {
+      "hash": "9511c43bd858727f82e1316e5c6861427e6279c764b053ac3a1033dc075fbf92",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\95\\9511c43bd858727f82e1316e5c6861427e6279c764b053ac3a1033dc075fbf92"
+    },
+    "lib/three/jsm/shaders/VerticalBlurShader.js": {
+      "hash": "67792abdf08ba2305fc2a2f45ca151f55b66a82f5aebbe45230246cdb72181d7",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\67\\67792abdf08ba2305fc2a2f45ca151f55b66a82f5aebbe45230246cdb72181d7"
+    },
+    "lib/three/jsm/shaders/VerticalTiltShiftShader.js": {
+      "hash": "96bed3fafdea8370d1330dc9854f9d604a6def8554db554368c917ee66403742",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\96\\96bed3fafdea8370d1330dc9854f9d604a6def8554db554368c917ee66403742"
+    },
+    "lib/three/jsm/shaders/VignetteShader.js": {
+      "hash": "5b122990efab55aa39ac5c72a09bc840e572773f5037b9127acfc8e31ee08b83",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\5b\\5b122990efab55aa39ac5c72a09bc840e572773f5037b9127acfc8e31ee08b83"
+    },
+    "lib/three/jsm/shaders/VolumeShader.js": {
+      "hash": "b1bd15947ccf8b5c5f38e599779775a32213d77354d4377154ff74a5dccf0082",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\b1\\b1bd15947ccf8b5c5f38e599779775a32213d77354d4377154ff74a5dccf0082"
+    },
+    "lib/three/jsm/shaders/WaterRefractionShader.js": {
+      "hash": "cad67ed479d112d787281b1ab37561659a50d5fad6ad951a2d9f89a45f229cf5",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\ca\\cad67ed479d112d787281b1ab37561659a50d5fad6ad951a2d9f89a45f229cf5"
+    },
+    "lib/three/jsm/utils/BufferGeometryUtils.js": {
+      "hash": "7bda2a8ba836b2bcf67cb938d4b9e1bb5d1b1bc616817103ed858c0b58296ce7",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\7b\\7bda2a8ba836b2bcf67cb938d4b9e1bb5d1b1bc616817103ed858c0b58296ce7"
+    },
+    "lib/three/jsm/utils/CameraUtils.js": {
+      "hash": "9d3fd8e3dbc94f50a45acf41b18a8f1d14254af403e90a19573036d127567def",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\9d\\9d3fd8e3dbc94f50a45acf41b18a8f1d14254af403e90a19573036d127567def"
+    },
+    "lib/three/jsm/utils/ColorUtils.js": {
+      "hash": "016c9556fb486cb8dd0e7a3d7ccdc074f7ac3ce09624db75c2463ec82739a19a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\01\\016c9556fb486cb8dd0e7a3d7ccdc074f7ac3ce09624db75c2463ec82739a19a"
+    },
+    "lib/three/jsm/utils/GaussianSplatUtils.js": {
+      "hash": "4b9b010149b3e1a7673de37638365e937e005a03ba706e4cd81301b717d30f54",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\4b\\4b9b010149b3e1a7673de37638365e937e005a03ba706e4cd81301b717d30f54"
+    },
+    "lib/three/jsm/utils/GeometryCompressionUtils.js": {
+      "hash": "0bb16305a0ed75a582e41361a17601fe460efa514af0fd470385f965cce10be6",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\0b\\0bb16305a0ed75a582e41361a17601fe460efa514af0fd470385f965cce10be6"
+    },
+    "lib/three/jsm/utils/GeometryUtils.js": {
+      "hash": "649f315d948f16bf32f43b86b3d96f05c9ffe36304ca6c94cf45ea35084d9864",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\64\\649f315d948f16bf32f43b86b3d96f05c9ffe36304ca6c94cf45ea35084d9864"
+    },
+    "lib/three/jsm/utils/LDrawUtils.js": {
+      "hash": "aaf8a11994c2e3a2e435d5e95842a5bb5501747ee4bcb59aa62fe4d2cea55dde",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\aa\\aaf8a11994c2e3a2e435d5e95842a5bb5501747ee4bcb59aa62fe4d2cea55dde"
+    },
+    "lib/three/jsm/utils/MeshletGeometryUtils.js": {
+      "hash": "91ed221ce39adfe9a7a29a3fda78050aa2da161f1829f9abe9957ada278aff73",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\91\\91ed221ce39adfe9a7a29a3fda78050aa2da161f1829f9abe9957ada278aff73"
+    },
+    "lib/three/jsm/utils/SceneOptimizer.js": {
+      "hash": "eea31a14b3d02b53a1952945ef9d85aaecc13585ac9fc5cbc8c56286d507598d",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\ee\\eea31a14b3d02b53a1952945ef9d85aaecc13585ac9fc5cbc8c56286d507598d"
+    },
+    "lib/three/jsm/utils/SceneUtils.js": {
+      "hash": "c617a3486d3f8d82f30bbed66aa8b0be6997e343f5531e20084ed432969fb21d",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\c6\\c617a3486d3f8d82f30bbed66aa8b0be6997e343f5531e20084ed432969fb21d"
+    },
+    "lib/three/jsm/utils/ShadowMapViewer.js": {
+      "hash": "d80ad3d17ecdc7dd2ec4a9aed66cc4ca5765af049012e0ca2d628a5d91f512cd",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\d8\\d80ad3d17ecdc7dd2ec4a9aed66cc4ca5765af049012e0ca2d628a5d91f512cd"
+    },
+    "lib/three/jsm/utils/ShadowMapViewerGPU.js": {
+      "hash": "8cc8b462c005e9539e8c977d4f1b96582061578adab7dd9697654fe27cc225bf",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\8c\\8cc8b462c005e9539e8c977d4f1b96582061578adab7dd9697654fe27cc225bf"
+    },
+    "lib/three/jsm/utils/SkeletonUtils.js": {
+      "hash": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\b1\\b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f"
+    },
+    "lib/three/jsm/utils/SortUtils.js": {
+      "hash": "a69012ad02b7dbdfca8d5384453a3a17c4c8e7c3fbedfa3b1f948c1ef121bf99",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\a6\\a69012ad02b7dbdfca8d5384453a3a17c4c8e7c3fbedfa3b1f948c1ef121bf99"
+    },
+    "lib/three/jsm/utils/UVsDebug.js": {
+      "hash": "67869b5c32f8fc4729b5a2a56d00c5a5db60c1d10f8a169c9cba8e84c1865e92",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\67\\67869b5c32f8fc4729b5a2a56d00c5a5db60c1d10f8a169c9cba8e84c1865e92"
+    },
+    "lib/three/jsm/utils/WebGLTextureUtils.js": {
+      "hash": "8434508ea5496e4958405d794241d371ef518ceb62b4f8a6a8a812878d82a1b1",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\84\\8434508ea5496e4958405d794241d371ef518ceb62b4f8a6a8a812878d82a1b1"
+    },
+    "lib/three/jsm/utils/WebGPUTextureUtils.js": {
+      "hash": "ddcb8051dc946e53163094c8f68304f549540f498aee35e7f2bfc784ce8ab47b",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\dd\\ddcb8051dc946e53163094c8f68304f549540f498aee35e7f2bfc784ce8ab47b"
+    },
+    "lib/three/jsm/utils/WorkerPool.js": {
+      "hash": "5ac7095fd566bc9ae48376055fd66edf27cb9ebbf9e1269dc206bfd4933ae9eb",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\5a\\5ac7095fd566bc9ae48376055fd66edf27cb9ebbf9e1269dc206bfd4933ae9eb"
+    },
+    "lib/three/jsm/utils/unwrapUVs.js": {
+      "hash": "af31b76b576e1ac99160625de7ff13f61130ae55c55df391e83e4a56df05576a",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\af\\af31b76b576e1ac99160625de7ff13f61130ae55c55df391e83e4a56df05576a"
+    },
+    "meta.json": {
+      "hash": "039a9276655c73112371d06ae1c74d5a25a0791ccd769745d3bdf8a90ee46a4c",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\03\\039a9276655c73112371d06ae1c74d5a25a0791ccd769745d3bdf8a90ee46a4c"
+    },
+    "package.json": {
+      "hash": "4386d7a8643e3e9f734013de7460d7fda19e41d2e262b56a7d10db0ec3f98691",
+      "content": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\43\\4386d7a8643e3e9f734013de7460d7fda19e41d2e262b56a7d10db0ec3f98691"
+    }
+  },
+  "revisions": {
+    "e29ce500-212f-4caf-b77f-55aa75676515": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796130082280,
+      "endedAt": 1796130082282,
+      "files": {
+        "assets/scene.js": {
+          "before": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\ba\\ba5fcb102df12c8d363acafbcf2b6c1a3d7aa427e3c0d99c39fe4b8ddbbf0f3b",
+          "after": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\10\\10d8ae147decad27b1e1f8e9e17804d764765339cd7f7c3c18e8f33b04f344b2"
+        }
+      }
+    },
+    "2e089ec8-78ff-49b7-b454-35e84066f8d6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796130145426,
+      "endedAt": 1796130145428,
+      "files": {
+        "assets/scene.js": {
+          "before": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\10\\10d8ae147decad27b1e1f8e9e17804d764765339cd7f7c3c18e8f33b04f344b2",
+          "after": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\7e\\7e6b05c3b63f77399ebf00f9122eb14d2c5c34185e0ac9893b45c16d89433fc3"
+        }
+      }
+    },
+    "fd4d34bd-68b4-4752-ba45-d9b981b88c2a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796130198340,
+      "endedAt": 1796130198342,
+      "files": {
+        "assets/scene.js": {
+          "before": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\7e\\7e6b05c3b63f77399ebf00f9122eb14d2c5c34185e0ac9893b45c16d89433fc3",
+          "after": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\25\\259d6a736409427c1a8fd8ac637f1be8b4a86885c68fd2ce4d1a4d4aeb8f88a0"
+        }
+      }
+    },
+    "294310d6-1cab-465d-a08b-6a23450f13e9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796130269380,
+      "endedAt": 1796130269384,
+      "files": {
+        "assets/scene.js": {
+          "before": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\25\\259d6a736409427c1a8fd8ac637f1be8b4a86885c68fd2ce4d1a4d4aeb8f88a0",
+          "after": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\35\\352e486397fdcca8ab47de3eb2d4684c34cb0924478859fbe32019b71f64af69"
+        }
+      }
+    },
+    "0556e5b8-295f-45a7-bb34-2a468d919d66": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796130311092,
+      "endedAt": 1796130311094,
+      "files": {
+        "assets/scene.js": {
+          "before": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\35\\352e486397fdcca8ab47de3eb2d4684c34cb0924478859fbe32019b71f64af69",
+          "after": "C:\\Users\\elain\\.cache\\hyperframes\\history\\3fb3c65f-8ff6-4099-823b-9261d384e25b\\blobs\\41\\410797372288e6dda1da5cdfe8f5a1d483be8d23c63f4abe4a3237e08e07a4b7"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "0556e5b8-295f-45a7-bb34-2a468d919d66",
+      "id": "a625fc1c-8f0a-4fca-b15d-b003cd7926a4-1"
+    },
+    "revisions": {
+      "e29ce500-212f-4caf-b77f-55aa75676515": [
+        {
+          "scope": "full",
+          "id": "557c12c9-e4b0-4fdc-9522-888ba0360140-0",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130097948,
+          "contentHash": "8d5b04a345b0bd9e3b0f12c88e466e527541682e090dcc083554d1014685329d",
+          "revision": "e29ce500-212f-4caf-b77f-55aa75676515",
+          "inputFingerprint": "328c5afb7c2589a223f8f367ba77c7c878a7abc3210c48ddb3ebbc616023b660",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "557c12c9-e4b0-4fdc-9522-888ba0360140-1",
+          "time": 2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130097949,
+          "contentHash": "6e1bd6072564e3555a825ead7d6aea88f2dc95e6e8d05ae1e248753fe30c082f",
+          "revision": "e29ce500-212f-4caf-b77f-55aa75676515",
+          "inputFingerprint": "328c5afb7c2589a223f8f367ba77c7c878a7abc3210c48ddb3ebbc616023b660",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "557c12c9-e4b0-4fdc-9522-888ba0360140-2",
+          "time": 6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130097950,
+          "contentHash": "a7b4b4a255242c567a4980e1a80aa8c6cdd9e831e77f55acc8903ed744cec9fb",
+          "revision": "e29ce500-212f-4caf-b77f-55aa75676515",
+          "inputFingerprint": "328c5afb7c2589a223f8f367ba77c7c878a7abc3210c48ddb3ebbc616023b660",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "557c12c9-e4b0-4fdc-9522-888ba0360140-3",
+          "time": 10,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130097951,
+          "contentHash": "fae87ddbbcad7e2afadd9b9c98270b0eba2ec4dba530119455ded9262f9f053e",
+          "revision": "e29ce500-212f-4caf-b77f-55aa75676515",
+          "inputFingerprint": "328c5afb7c2589a223f8f367ba77c7c878a7abc3210c48ddb3ebbc616023b660",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "557c12c9-e4b0-4fdc-9522-888ba0360140-4",
+          "time": 14,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130097951,
+          "contentHash": "ac121c47222695444a5932a4fbaaab97e3c67eb1c433d715d61695453540a5ce",
+          "revision": "e29ce500-212f-4caf-b77f-55aa75676515",
+          "inputFingerprint": "328c5afb7c2589a223f8f367ba77c7c878a7abc3210c48ddb3ebbc616023b660",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "557c12c9-e4b0-4fdc-9522-888ba0360140-5",
+          "time": 18,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130097952,
+          "contentHash": "4886c2d971ef11743fa954350f7d5e79135d7b8ff7307263b9c49ffda79ee627",
+          "revision": "e29ce500-212f-4caf-b77f-55aa75676515",
+          "inputFingerprint": "328c5afb7c2589a223f8f367ba77c7c878a7abc3210c48ddb3ebbc616023b660",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        }
+      ],
+      "2e089ec8-78ff-49b7-b454-35e84066f8d6": [
+        {
+          "scope": "full",
+          "id": "6620b484-710c-420e-815b-c4dda9d49c94-0",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130161465,
+          "contentHash": "a50f782d053eff95e4e023f4bdca4653a6c9f5d2d294e8177120718ca681c4ff",
+          "revision": "2e089ec8-78ff-49b7-b454-35e84066f8d6",
+          "inputFingerprint": "e3b58c54d42e80416721c3334659410384e20f71c094e62e681badf023da0afd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "6620b484-710c-420e-815b-c4dda9d49c94-1",
+          "time": 1.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130161467,
+          "contentHash": "129334327dc08f9588d5b065484435fe56ad17aff9324f660ecb8c6d80033d66",
+          "revision": "2e089ec8-78ff-49b7-b454-35e84066f8d6",
+          "inputFingerprint": "e3b58c54d42e80416721c3334659410384e20f71c094e62e681badf023da0afd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "6620b484-710c-420e-815b-c4dda9d49c94-2",
+          "time": 6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130161469,
+          "contentHash": "8a9fbe9a4e2a84e6299582072cb568ccd94924c94736d766fdb20f967448ac5d",
+          "revision": "2e089ec8-78ff-49b7-b454-35e84066f8d6",
+          "inputFingerprint": "e3b58c54d42e80416721c3334659410384e20f71c094e62e681badf023da0afd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "6620b484-710c-420e-815b-c4dda9d49c94-3",
+          "time": 9.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130161470,
+          "contentHash": "e66e87b8cf4d426460889c2c376de15b50952174d77ded4e9387c8f75a8fbbcb",
+          "revision": "2e089ec8-78ff-49b7-b454-35e84066f8d6",
+          "inputFingerprint": "e3b58c54d42e80416721c3334659410384e20f71c094e62e681badf023da0afd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "6620b484-710c-420e-815b-c4dda9d49c94-4",
+          "time": 17,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130161471,
+          "contentHash": "c30fe6ce80ea77a5a0e7e485a737627c703f7fc0de54cbda10f515d4dd13dbf2",
+          "revision": "2e089ec8-78ff-49b7-b454-35e84066f8d6",
+          "inputFingerprint": "e3b58c54d42e80416721c3334659410384e20f71c094e62e681badf023da0afd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "6620b484-710c-420e-815b-c4dda9d49c94-5",
+          "time": 19.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130161473,
+          "contentHash": "a94a344045229ab42ebdeaffa37d302b1a26c38be516b96b6155447ce7d7e46b",
+          "revision": "2e089ec8-78ff-49b7-b454-35e84066f8d6",
+          "inputFingerprint": "e3b58c54d42e80416721c3334659410384e20f71c094e62e681badf023da0afd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        }
+      ],
+      "fd4d34bd-68b4-4752-ba45-d9b981b88c2a": [
+        {
+          "scope": "full",
+          "id": "f4025a9a-aa69-4317-995f-2760c65996fb-0",
+          "time": 1.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130235674,
+          "contentHash": "129334327dc08f9588d5b065484435fe56ad17aff9324f660ecb8c6d80033d66",
+          "revision": "fd4d34bd-68b4-4752-ba45-d9b981b88c2a",
+          "inputFingerprint": "522ee2a595d6932a48da4c6af77a75696097f42bfa40a744b7eb879d934f23f9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "f4025a9a-aa69-4317-995f-2760c65996fb-1",
+          "time": 9.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130235677,
+          "contentHash": "757514a9005d441acce836a04c0319b2a4093791b567b86e9ec41a7295dff248",
+          "revision": "fd4d34bd-68b4-4752-ba45-d9b981b88c2a",
+          "inputFingerprint": "522ee2a595d6932a48da4c6af77a75696097f42bfa40a744b7eb879d934f23f9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "f4025a9a-aa69-4317-995f-2760c65996fb-2",
+          "time": 12.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130235679,
+          "contentHash": "7bfcfb3e7cb17dc1b0b032d2ffd0723ec6a1d0f438e5a6e97800b0b183e58cf3",
+          "revision": "fd4d34bd-68b4-4752-ba45-d9b981b88c2a",
+          "inputFingerprint": "522ee2a595d6932a48da4c6af77a75696097f42bfa40a744b7eb879d934f23f9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "f4025a9a-aa69-4317-995f-2760c65996fb-3",
+          "time": 17.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130235681,
+          "contentHash": "fda84aa5cf537fb0dcbc2917342b451564a95eb4cf810c33824a0ae4e8d0d86f",
+          "revision": "fd4d34bd-68b4-4752-ba45-d9b981b88c2a",
+          "inputFingerprint": "522ee2a595d6932a48da4c6af77a75696097f42bfa40a744b7eb879d934f23f9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "f4025a9a-aa69-4317-995f-2760c65996fb-4",
+          "time": 19.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130235683,
+          "contentHash": "e8e0494c52fcd68f18feee2d7fad2e309aa825276c94bd6caf93ab4dc613166f",
+          "revision": "fd4d34bd-68b4-4752-ba45-d9b981b88c2a",
+          "inputFingerprint": "522ee2a595d6932a48da4c6af77a75696097f42bfa40a744b7eb879d934f23f9",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        }
+      ],
+      "294310d6-1cab-465d-a08b-6a23450f13e9": [
+        {
+          "scope": "full",
+          "id": "ff42c3dd-1262-455b-b34a-4ae4047b241a-0",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130282593,
+          "contentHash": "4bf122cc3ad6a5e05eab2d16dee38761c401e85cdeea7b58efff116be354f972",
+          "revision": "294310d6-1cab-465d-a08b-6a23450f13e9",
+          "inputFingerprint": "aedb21e2def07784b70643c21cc06cbeaba8b139fc1fa643c51a22bfc469b032",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "ff42c3dd-1262-455b-b34a-4ae4047b241a-1",
+          "time": 0.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130282596,
+          "contentHash": "3ea1b34c1439bdfa5648f8c4364f21ea8c2ee050b13b2c59062ba35b7634395e",
+          "revision": "294310d6-1cab-465d-a08b-6a23450f13e9",
+          "inputFingerprint": "aedb21e2def07784b70643c21cc06cbeaba8b139fc1fa643c51a22bfc469b032",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        },
+        {
+          "scope": "full",
+          "id": "ff42c3dd-1262-455b-b34a-4ae4047b241a-2",
+          "time": 9.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130282599,
+          "contentHash": "a661768562b7329a8d6678411ae443da2ba06a1765d99ec0898812e0144746a8",
+          "revision": "294310d6-1cab-465d-a08b-6a23450f13e9",
+          "inputFingerprint": "aedb21e2def07784b70643c21cc06cbeaba8b139fc1fa643c51a22bfc469b032",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0ea1123c-c916-40e5-8cad-0439cdb45f1c"
+        }
+      ],
+      "0556e5b8-295f-45a7-bb34-2a468d919d66": [
+        {
+          "scope": "full",
+          "id": "a625fc1c-8f0a-4fca-b15d-b003cd7926a4-0",
+          "image": "C:\\Users\\elain\\Projetos\\gtech-site\\3d-render\\.hyperframes\\artifacts\\snapshots\\fe69ce37-61e6-4a0a-95c5-a25682a01d7d\\frame-00-at-0.5s.png",
+          "time": 0.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130323618,
+          "contentHash": "ab87cf9f1c50419c204fe0b74548ef8dd4a32d778d1201c3e6ee4c16fc7b3b55",
+          "revision": "0556e5b8-295f-45a7-bb34-2a468d919d66",
+          "inputFingerprint": "095fc176ee00fd2f848691c3631fabdb6315abadc366fca77f3973a8db1034d4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a625fc1c-8f0a-4fca-b15d-b003cd7926a4-1",
+          "image": "C:\\Users\\elain\\Projetos\\gtech-site\\3d-render\\.hyperframes\\artifacts\\snapshots\\fe69ce37-61e6-4a0a-95c5-a25682a01d7d\\frame-01-at-9.5s.png",
+          "time": 9.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796130323621,
+          "contentHash": "a4480c156afa1560231ba50d1143336df39d5a04d57a09c7d0e13bc89c45340a",
+          "revision": "0556e5b8-295f-45a7-bb34-2a468d919d66",
+          "inputFingerprint": "095fc176ee00fd2f848691c3631fabdb6315abadc366fca77f3973a8db1034d4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "2dd87dfc-a2b8-42ea-ba17-836409946eee-0",
+        "image": "C:\\Users\\elain\\Projetos\\gtech-site\\3d-render\\.hyperframes\\artifacts\\snapshots\\bd726654-2b6f-4d16-96ac-c24466af5b4f\\frame-00-at-0s.png",
+        "time": 0,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796130007844,
+        "contentHash": "a2d75d04c0f4472874e0ad4d2dcfd9a65b42a79e307328003081247f6a21ad24",
+        "revision": null,
+        "inputFingerprint": "f6f12240a1ed1a54b3cfead60cdb3c91136a07bf70d814c95e0585afe4b77269",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2dd87dfc-a2b8-42ea-ba17-836409946eee-1",
+        "image": "C:\\Users\\elain\\Projetos\\gtech-site\\3d-render\\.hyperframes\\artifacts\\snapshots\\bd726654-2b6f-4d16-96ac-c24466af5b4f\\frame-01-at-5s.png",
+        "time": 5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796130007844,
+        "contentHash": "3c42926e8beaa7cca9fecf9a00858bc9e77e8e683ed41fed8b5374c8e162e41d",
+        "revision": null,
+        "inputFingerprint": "f6f12240a1ed1a54b3cfead60cdb3c91136a07bf70d814c95e0585afe4b77269",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2dd87dfc-a2b8-42ea-ba17-836409946eee-2",
+        "image": "C:\\Users\\elain\\Projetos\\gtech-site\\3d-render\\.hyperframes\\artifacts\\snapshots\\bd726654-2b6f-4d16-96ac-c24466af5b4f\\frame-02-at-9s.png",
+        "time": 9,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796130007844,
+        "contentHash": "6e4cf0d59e3e8191af41a8f674f5dd3802d6e198c4214a80538fd8ed46efa814",
+        "revision": null,
+        "inputFingerprint": "f6f12240a1ed1a54b3cfead60cdb3c91136a07bf70d814c95e0585afe4b77269",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2dd87dfc-a2b8-42ea-ba17-836409946eee-3",
+        "image": "C:\\Users\\elain\\Projetos\\gtech-site\\3d-render\\.hyperframes\\artifacts\\snapshots\\bd726654-2b6f-4d16-96ac-c24466af5b4f\\frame-03-at-14s.png",
+        "time": 14,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796130007844,
+        "contentHash": "d9c5424bfc4d3e5563aabcefd66edab91461d4f9668c9c8a5686fc1d59c8ca47",
+        "revision": null,
+        "inputFingerprint": "f6f12240a1ed1a54b3cfead60cdb3c91136a07bf70d814c95e0585afe4b77269",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2dd87dfc-a2b8-42ea-ba17-836409946eee-4",
+        "image": "C:\\Users\\elain\\Projetos\\gtech-site\\3d-render\\.hyperframes\\artifacts\\snapshots\\bd726654-2b6f-4d16-96ac-c24466af5b4f\\frame-04-at-18s.png",
+        "time": 18,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796130007845,
+        "contentHash": "0040aa0ba162e72441f1957eb0c31d3a24318469c4497e5d4f06ca70c5669b4d",
+        "revision": null,
+        "inputFingerprint": "f6f12240a1ed1a54b3cfead60cdb3c91136a07bf70d814c95e0585afe4b77269",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2dd87dfc-a2b8-42ea-ba17-836409946eee-5",
+        "image": "C:\\Users\\elain\\Projetos\\gtech-site\\3d-render\\.hyperframes\\artifacts\\snapshots\\bd726654-2b6f-4d16-96ac-c24466af5b4f\\frame-05-at-19.75s.png",
+        "time": 19.75,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796130007845,
+        "contentHash": "94b7eb757626b08d5c975a5c0c6510a8905dd1198d7af60e8e917bd707e7c418",
+        "revision": null,
+        "inputFingerprint": "f6f12240a1ed1a54b3cfead60cdb3c91136a07bf70d814c95e0585afe4b77269",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "0ea1123c-c916-40e5-8cad-0439cdb45f1c",
+      "completedAt": 1796130502376,
+      "output": "C:\\Users\\elain\\Projetos\\gtech-site\\3d-render\\renders\\gtech-3d.mp4",
+      "status": "completed",
+      "revision": "0556e5b8-295f-45a7-bb34-2a468d919d66"
+    },
+    "retainedRevisions": [
+      "0556e5b8-295f-45a7-bb34-2a468d919d66"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
